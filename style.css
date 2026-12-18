@@ -289,3 +289,25 @@ dialog{padding:13px 15px}dialog .section-head{margin-bottom:8px}.spacer{height:7
 @media(prefers-reduced-motion:reduce){.gem-art{animation:none!important;filter:drop-shadow(0 0 3px #159dff66)!important}.reward-stage .chest-art,.reward-rays,.reward-aura{animation:none!important}.reward-opening .closed-sprite{opacity:0}.reward-opening .open-sprite{opacity:1}.gem-burst{display:none}}
 
 .apple-btn{background:#111!important;color:#fff!important;border:1px solid #777!important;margin-top:10px;font-weight:600}
+
+/* Reward feedback is purely visual and never intercepts taps. */
+#xp-feedback{position:fixed;inset:0;z-index:125;pointer-events:none;display:grid;place-items:center}
+.xp-pop{position:absolute;display:grid;place-items:center;color:#fff;isolation:isolate;animation:xp-rise 1.2s cubic-bezier(.18,.8,.3,1) both}
+.xp-total{display:flex;align-items:center;gap:8px;padding:10px 19px;border-radius:22px;line-height:1.05;font-size:clamp(20px,5vw,32px);font-weight:800;background:#112a24ed;border:1px solid #68eab2;box-shadow:0 0 34px #41ec9a86;text-shadow:0 0 12px #55eeb8;color:#c9ffe4}
+.xp-total b{font-size:1.3em}.xp-total .icon{width:28px;height:28px}
+.xp-minus .xp-total{background:#361f27ed;border-color:#ff9f9f;color:#ffd9d9;text-shadow:none;box-shadow:0 0 30px #ff779542}
+.xp-glow{position:absolute;inset:-36px;z-index:-1;border-radius:50%;background:radial-gradient(ellipse,#68ffbb89,transparent 69%);animation:xp-glow 1s ease-out both}
+.xp-minus .xp-glow{background:radial-gradient(ellipse,#ff8a9c50,transparent 70%)}
+.xp-spark{position:absolute;width:9px;height:9px;background:#e6ffba;box-shadow:0 0 12px #9afca6;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:xp-spark 1s ease-out both}
+.xp-minus .xp-spark{background:#ffada7;box-shadow:0 0 7px #ff7c85}
+@keyframes xp-rise{0%{transform:translateY(20px) scale(.65);opacity:0}17%{transform:translateY(0) scale(1.08);opacity:1}40%,65%{transform:translateY(-8px) scale(1);opacity:1}100%{transform:translateY(-60px) scale(.9);opacity:0}}
+@keyframes xp-spark{0%{transform:rotate(var(--a)) translateX(10px) scale(.2);opacity:0}25%{opacity:1}100%{transform:rotate(var(--a)) translateX(var(--r)) scale(.15);opacity:0}}
+@keyframes xp-glow{0%{opacity:.3;transform:scale(.7)}40%{opacity:1;transform:scale(1.05)}100%{opacity:0;transform:scale(1.4)}}
+.chest-tap,.reward-chest-tap{border:0;background:transparent;padding:0;color:inherit;display:grid;place-items:center;cursor:pointer;touch-action:manipulation}
+.chest-tap{flex:none;border-radius:16px;min-height:44px;min-width:44px}.reward-chest-tap{position:absolute;inset:0;z-index:3;width:100%;height:100%;border-radius:24px}
+.chest-tap:focus-visible,.reward-chest-tap:focus-visible{outline:3px solid #48d8ff;outline-offset:4px}
+.reward-chest-tap .chest-art{width:min(95%,310px);height:100%;pointer-events:none}.reward-chest-tap:active .chest-art,.chest-tap:active .chest-art{filter:brightness(1.16)}
+#reminder-alert{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(calc(100% - 24px),460px);z-index:130;background:var(--card,#17252a);border:1px solid #20b987;border-radius:18px;padding:12px;box-shadow:0 12px 38px #0005;color:var(--text,#fff)}
+#reminder-alert[hidden]{display:none}#reminder-alert p{font-size:.82rem;margin:3px 0;overflow-wrap:anywhere}
+#reminder-mode,#alarm-tone,#notification-tone{min-width:0;width:100%}#reminder-status{margin-top:8px}
+@media(prefers-reduced-motion:reduce){.xp-pop{animation:none!important;opacity:1;transform:none}.xp-glow,.xp-spark{display:none}}
