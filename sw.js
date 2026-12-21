@@ -1,7 +1,7 @@
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = "streakly-shell-" + SCOPE.pathname + "-";
-const CACHE = PREFIX + "660994f48338aeb9";
-const SHELL = ["","style.css","app.js","logo.webp","bbhattrix.webp","icon-maskable.png","dock-home.webp","dock-streak.webp","dock-quests.webp","dock-league.webp","dock-profile.webp","gem-diamond.webp","chest-closed.webp","chest-open.webp","icon-192.png","icon-512.png","inter-regular.ttf","inter-bold.ttf","manifest.webmanifest",...["breeze","chime","bell","pulse","signal","classic"].map(t=>"tone-"+t+".wav")].map(path=>new URL(path,SCOPE).href);
+const CACHE = PREFIX + "660994f48338aeb9-v2";
+const SHELL = ["","style-240-660994f4.css","app-240-660994f4.js","logo.webp","bbhattrix.webp","icon-maskable.png","dock-home.webp","dock-streak.webp","dock-quests.webp","dock-league.webp","dock-profile.webp","gem-diamond.webp","chest-closed.webp","chest-open.webp","icon-192.png","icon-512.png","inter-regular.ttf","inter-bold.ttf","manifest.webmanifest",...["breeze","chime","bell","pulse","signal","classic"].map(t=>"tone-"+t+".wav")].map(path=>new URL(path,SCOPE).href);
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{
