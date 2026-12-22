@@ -4,7 +4,7 @@
   <p><strong>Small habits. Big momentum.</strong></p>
   <p>Make everyday progress feel rewarding — one habit at a time.</p>
   <p><a href="https://github.com/bbhattrix/streakly-web/releases/download/v2.4.1-android/STREAKLY-2.4.1-Android.apk"><strong>Download for Android</strong></a> &nbsp; · &nbsp; <a href="https://bbhattrix.github.io/streakly-web/"><strong>Open on iPhone, iPad or web</strong></a></p>
-  <p>Free to use · Android 2.4.1 · iPhone and web access</p>
+  <p>Free to use · Version 2.4.1 · Android, iPhone and web access</p>
 </div>
 
 ## A little better every day
