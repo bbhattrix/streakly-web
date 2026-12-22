@@ -327,3 +327,6 @@ img.icon.icon-flame,.flame-live img.icon.icon-flame,:is(.footer-nav,.nav) img.ic
 #reminder-alert{border:1px solid #1fe5a1;background:linear-gradient(125deg,#10362f,#142822 70%);color:#f3fff9;box-shadow:0 10px 38px #00b98935;overflow:hidden;border-left:4px solid #05b184}
 #reminder-alert .reminder-brand-icon{width:44px;height:44px;flex:none;display:grid;place-items:center}#reminder-alert .reminder-brand-icon svg{width:44px;height:44px}#reminder-alert strong,#reminder-alert small{display:block}#reminder-alert small{font-size:9px;font-weight:700;color:#62e5b4;letter-spacing:.07em;margin-bottom:4px}
 @media(prefers-reduced-motion:reduce){img.icon.icon-flame,.flame-live img.icon.icon-flame,:is(.footer-nav,.nav) img.icon.icon-flame{animation:none!important;transform:none!important}}
+
+/* Stop elastic stretching at the vertical scroll boundary; preserve ordinary scrolling. */
+html,body,dialog{overscroll-behavior-y:none}
