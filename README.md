@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="icon-512.png" width="104" alt="STREAKLY logo" />
+  <img src="docs/icon-512.png" width="104" alt="STREAKLY logo" />
   <h1>STREAKLY</h1>
   <p><strong>Small habits. Big momentum.</strong></p>
   <p>Make everyday progress feel rewarding — one habit at a time.</p>
@@ -56,6 +56,6 @@ For feedback or support, [open an issue](https://github.com/bbhattrix/streakly-w
 ---
 
 <div align="center">
-  <img src="bbhattrix.webp" width="42" alt="BBHAttrix logo" />
+  <img src="docs/bbhattrix.webp" width="42" alt="BBHAttrix logo" />
   <p><strong>STREAKLY · Developed by BBHAttrix</strong></p>
 </div>
