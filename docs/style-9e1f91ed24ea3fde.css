@@ -328,5 +328,21 @@ img.icon.icon-flame,.flame-live img.icon.icon-flame,:is(.footer-nav,.nav) img.ic
 #reminder-alert .reminder-brand-icon{width:44px;height:44px;flex:none;display:grid;place-items:center}#reminder-alert .reminder-brand-icon svg{width:44px;height:44px}#reminder-alert strong,#reminder-alert small{display:block}#reminder-alert small{font-size:9px;font-weight:700;color:#62e5b4;letter-spacing:.07em;margin-bottom:4px}
 @media(prefers-reduced-motion:reduce){img.icon.icon-flame,.flame-live img.icon.icon-flame,:is(.footer-nav,.nav) img.icon.icon-flame{animation:none!important;transform:none!important}}
 
+/* Welcome tour */
+.tour-screen{align-items:center;justify-content:center;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom))}
+.tour-card{width:min(100%,460px);display:flex;flex-direction:column;align-items:flex-start}
+.tour-progress{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:10px}
+.tour-icon{width:74px;height:74px;margin:14px 0 6px;display:grid;place-items:center;border-radius:22px;background:var(--green-soft);color:var(--primary)}
+.tour-icon .icon{width:46px;height:46px}
+.tour-icon img.dock-icon{width:46px;height:46px}
+.tour-card h1{margin:8px 0 6px}
+.tour-card p{min-height:96px;margin:0}
+.tour-dots{display:flex;gap:6px;margin:14px 0 18px}
+.tour-dot{width:8px;height:8px;border-radius:99px;background:var(--edge);display:block;transition:width .2s ease,background .2s ease}
+.tour-dot.on{width:22px;background:var(--primary)}
+.tour-actions{display:flex;gap:10px;width:100%}
+.tour-actions .btn{flex:1}
+.tour-skip{margin-top:8px}
+
 /* Stop elastic stretching at the vertical scroll boundary; preserve ordinary scrolling. */
 html,body,dialog{overscroll-behavior-y:none}
